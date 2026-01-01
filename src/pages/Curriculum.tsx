@@ -15,41 +15,41 @@ const modules = [
     icon: BookOpen,
     color: "bg-success/10 text-success border-success/20",
     duration: "1 week",
-    description: "Build a solid foundation with React fundamentals",
+    description: "Build a solid foundation with Angular fundamentals",
     topics: [
       {
-        title: "Introduction to React & JSX",
+        title: "Introduction to Angular & TypeScript",
         lessons: [
-          "What is React & Why Use It",
+          "What is Angular & Why Use It",
           "Setting Up Development Environment",
-          "Understanding JSX Syntax",
-          "Creating Your First React Component",
+          "Understanding TypeScript Basics",
+          "Creating Your First Angular Component",
         ],
       },
       {
-        title: "Components & Props",
+        title: "Components & Templates",
         lessons: [
-          "Functional Components vs Class Components",
-          "Understanding Props & Prop Types",
-          "Component Composition",
+          "Component Architecture & Structure",
+          "Understanding Templates & Data Binding",
+          "Component Communication",
           "Building Reusable Components",
         ],
       },
       {
-        title: "State & Event Handling",
+        title: "Data Binding & Directives",
         lessons: [
-          "Understanding Component State",
-          "Using useState Hook",
-          "Handling User Events",
-          "Controlled vs Uncontrolled Components",
+          "Interpolation, Property & Event Binding",
+          "Two-way Data Binding with ngModel",
+          "Structural Directives (@if, @for, @switch)",
+          "Attribute Directives",
         ],
       },
       {
-        title: "Conditional Rendering & Lists",
+        title: "Dependency Injection & Services",
         lessons: [
-          "Conditional Rendering Patterns",
-          "Rendering Lists with map()",
-          "Keys in React Lists",
+          "Understanding Dependency Injection",
+          "Creating & Using Services",
+          "Service Lifecycle & Providers",
           "Building a Todo App Project",
         ],
       },
@@ -60,42 +60,42 @@ const modules = [
     icon: Code2,
     color: "bg-accent/10 text-accent border-accent/20",
     duration: "1 week",
-    description: "Master React Hooks, Routing, and Context API",
+    description: "Master Angular Router, Forms, and HTTP Client",
     topics: [
       {
-        title: "React Hooks Deep Dive",
+        title: "Angular Router & Navigation",
         lessons: [
-          "useState & useEffect Hooks",
-          "useContext & Custom Hooks",
-          "useReducer for Complex State",
-          "Rules of Hooks & Best Practices",
+          "Setting Up Angular Router",
+          "Route Configuration",
+          "Route Parameters & Query Strings",
+          "Guards & Protected Routes",
         ],
       },
       {
-        title: "React Router & Navigation",
+        title: "Reactive Forms & Template-driven Forms",
         lessons: [
-          "Setting Up React Router",
-          "Route Configuration & Navigation",
-          "URL Parameters & Query Strings",
-          "Protected Routes & Authentication",
-        ],
-      },
-      {
-        title: "Forms & Controlled Components",
-        lessons: [
-          "Building Forms in React",
+          "Building Forms in Angular",
           "Form Validation & Error Handling",
-          "Using React Hook Form",
+          "Reactive Forms vs Template-driven",
           "Building a Contact Form Project",
         ],
       },
       {
-        title: "Context API for State Management",
+        title: "HTTP Client & Observables Basics",
         lessons: [
-          "Understanding Context API",
-          "Creating & Using Context",
-          "Context vs Props Drilling",
-          "Building a Theme Switcher",
+          "Using HttpClient Service",
+          "Understanding Observables & RxJS",
+          "Making API Calls & Error Handling",
+          "Async Pipe & Data Fetching Patterns",
+        ],
+      },
+      {
+        title: "Pipes & Custom Pipes",
+        lessons: [
+          "Built-in Pipes (Date, Currency, etc.)",
+          "Creating Custom Pipes",
+          "Async Pipe for Observables",
+          "Pipe Transform & Pure Pipes",
         ],
       },
     ],
@@ -105,33 +105,42 @@ const modules = [
     icon: Terminal,
     color: "bg-primary/10 text-primary border-primary/20",
     duration: "1 week",
-    description: "Learn production-ready React patterns, testing, and optimization",
+    description: "Learn production-ready Angular patterns, testing, and optimization",
     topics: [
       {
-        title: "Performance Optimization",
+        title: "RxJS Deep Dive",
         lessons: [
-          "React.memo & useMemo",
-          "useCallback Hook",
-          "Code Splitting & Lazy Loading",
-          "React DevTools Profiling",
+          "Operators (map, filter, switchMap, etc.)",
+          "Subjects & BehaviorSubject",
+          "Error Handling & Retry Logic",
+          "Advanced Observable Patterns",
         ],
       },
       {
-        title: "Testing with React Testing Library",
+        title: "State Management",
+        lessons: [
+          "NgRx Fundamentals & Store",
+          "Signals API for Reactive State",
+          "Choosing the Right State Solution",
+          "Building a Shopping Cart App",
+        ],
+      },
+      {
+        title: "Testing with Jasmine & Karma",
         lessons: [
           "Setting Up Testing Environment",
           "Writing Component Tests",
-          "Testing User Interactions",
-          "Mocking & Integration Testing",
+          "Testing Services & HTTP Calls",
+          "Integration & E2E Testing",
         ],
       },
       {
-        title: "State Management Solutions",
+        title: "Performance Optimization",
         lessons: [
-          "Redux Toolkit Fundamentals",
-          "Zustand for Lightweight State",
-          "Choosing the Right State Solution",
-          "Building a Shopping Cart App",
+          "OnPush Change Detection Strategy",
+          "Lazy Loading & Code Splitting",
+          "TrackBy Functions for Lists",
+          "Angular DevTools Profiling",
         ],
       },
     ],
@@ -139,19 +148,19 @@ const modules = [
   {
     level: "Week 4: Enterprise Projects",
     icon: Layers,
-    color: "bg-react-blue/10 text-react-blue border-react-blue/20",
+    color: "bg-angular-red/10 text-angular-red border-angular-red/20",
     duration: "1 week",
-    description: "Build 3 enterprise-level applications and master React 19 features",
+    description: "Build 3 enterprise-level applications and master Angular V21 features",
     topics: [
       {
-        title: "React 19: Latest Features & Patterns",
+        title: "Angular V21: Latest Features & Migration",
         lessons: [
-          "What's New in React 19 & Migration Guide",
-          "React Server Components: Understanding & Implementation",
-          "React Actions & useActionState Hook",
-          "useEffectEvent Hook: Extracting Non-Reactive Logic",
-          "Activity Component: Managing UI State Lifecycle",
-          "cacheSignal for Server Components & Performance",
+          "What's New in Angular V21 & Migration Guide",
+          "Signals API: Complete Guide",
+          "Standalone Components & New Architecture",
+          "Control Flow Syntax (@if, @for, @switch)",
+          "Server-Side Rendering with Angular Universal",
+          "Improved Performance & Bundle Size",
         ],
       },
       {
@@ -191,15 +200,15 @@ const Curriculum = () => {
       {/* Hero Section */}
       <section className="bg-gradient-hero text-primary-foreground py-16 md:py-24">
         <div className="container text-center">
-          <div className="inline-flex items-center gap-2 bg-react-blue/20 text-react-blue px-4 py-2 rounded-full text-sm font-medium mb-6">
+          <div className="inline-flex items-center gap-2 bg-angular-red/20 text-angular-red px-4 py-2 rounded-full text-sm font-medium mb-6">
             <Layers className="h-4 w-4" />
             Complete Learning Path
           </div>
           <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            Full ReactJS Curriculum
+            Full Angular V21 Curriculum
           </h1>
           <p className="text-lg text-primary-foreground/80 max-w-2xl mx-auto">
-            A structured 4-week intensive program taking you from absolute beginner to confident React developer.
+            A structured 4-week intensive program taking you from absolute beginner to confident Angular developer.
           </p>
         </div>
       </section>

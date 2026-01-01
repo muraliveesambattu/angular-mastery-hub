@@ -16,7 +16,7 @@ const plans = [
     features: [
       "Complete course syllabus PDF",
       "First 3 lessons access",
-      "React cheat sheet",
+      "Angular V21 cheat sheet",
       "Community forum access",
     ],
     cta: "Download Free Guide",
@@ -28,7 +28,7 @@ const plans = [
     icon: Zap,
     price: "₹12,999",
     originalPrice: "₹24,999",
-    description: "Everything you need to master ReactJS",
+    description: "Everything you need to master Angular V21",
     features: [
       "Full 4-week intensive curriculum",
       "40+ hours of video content",
@@ -42,27 +42,7 @@ const plans = [
     cta: "Enroll Now",
     variant: "default" as const,
     popular: true,
-  },
-  {
-    name: "Premium",
-    icon: Crown,
-    price: "₹24,999",
-    originalPrice: "₹39,999",
-    description: "Accelerate your learning with mentorship",
-    features: [
-      "Everything in Complete Course",
-      "3 Enterprise Applications",
-      "1-on-1 mentorship sessions (4x)",
-      "Code review for your projects",
-      "Resume & portfolio review",
-      "Job interview preparation",
-      "Private Slack access",
-      "Priority support",
-    ],
-    cta: "Get Premium Access",
-    variant: "default" as const,
-    popular: false,
-  },
+  }
 ];
 
 const faqs = [
@@ -92,7 +72,7 @@ const Pricing = () => {
       {/* Hero Section */}
       <section className="bg-gradient-hero text-primary-foreground py-16 md:py-24">
         <div className="container text-center">
-          <div className="inline-flex items-center gap-2 bg-react-blue/20 text-react-blue px-4 py-2 rounded-full text-sm font-medium mb-6">
+          <div className="inline-flex items-center gap-2 bg-angular-red/20 text-angular-red px-4 py-2 rounded-full text-sm font-medium mb-6">
             <Rocket className="h-4 w-4" />
             Invest in Your Future
           </div>
@@ -107,7 +87,7 @@ const Pricing = () => {
 
       {/* Pricing Cards */}
       <SectionWrapper>
-        <div className="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
           {plans.map((plan, index) => (
             <Card
               key={index}
@@ -169,22 +149,6 @@ const Pricing = () => {
               </CardContent>
             </Card>
           ))}
-        </div>
-      </SectionWrapper>
-
-      {/* Money Back Guarantee */}
-      <SectionWrapper className="bg-secondary">
-        <div className="max-w-2xl mx-auto text-center">
-          <div className="h-16 w-16 rounded-full bg-success/10 flex items-center justify-center mx-auto mb-6">
-            <Check className="h-8 w-8 text-success" />
-          </div>
-          <h2 className="text-2xl md:text-3xl font-bold mb-4">
-            30-Day Money-Back Guarantee
-          </h2>
-          <p className="text-muted-foreground">
-            We're confident you'll love the course. If you're not completely satisfied within 30 days,
-            just email us and we'll give you a full refund – no questions asked.
-          </p>
         </div>
       </SectionWrapper>
 

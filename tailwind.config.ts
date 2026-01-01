@@ -47,9 +47,9 @@ export default {
           DEFAULT: "hsl(var(--success))",
           foreground: "hsl(var(--success-foreground))",
         },
-        "react-blue": {
-          DEFAULT: "hsl(var(--react-blue))",
-          foreground: "hsl(var(--react-blue-foreground))",
+        "angular-red": {
+          DEFAULT: "hsl(var(--angular-red))",
+          foreground: "hsl(var(--angular-red-foreground))",
         },
         popover: {
           DEFAULT: "hsl(var(--popover))",

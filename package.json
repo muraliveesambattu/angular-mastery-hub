@@ -1,8 +1,9 @@
 {
-  "name": "vite_react_shadcn_ts",
+  "name": "angular-mastery-platform",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "description": "Angular V21 training platform - comprehensive 4-week curriculum from beginner to advanced",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
